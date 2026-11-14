@@ -11644,7 +11644,7 @@
     },
     "depparse": {
       "combined_charlm": {
-        "md5": "5fb42652a2b93db3c7099ae511f4098e",
+        "md5": "56ba94313c23e13249175c551e0814eb",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11658,19 +11658,21 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "5fb42652a2b93db3c7099ae511f4098e"
       },
       "combined_nocharlm": {
-        "md5": "ac398ac469ce2bdea995b4f0658ad777",
+        "md5": "96112a83a5094b83bb9ea348d060e4c8",
         "dependencies": [
           {
             "model": "pretrain",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "ac398ac469ce2bdea995b4f0658ad777"
       },
       "combined_rinna-roberta": {
-        "md5": "014338b180b7829085a13878c1ca3588",
+        "md5": "e5d581fd78cf274f45cf7e3ecc60d1a9",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11684,7 +11686,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "014338b180b7829085a13878c1ca3588"
       },
       "gsd_charlm": {
         "md5": "6a1bab307823ebf30972e5703d979437",
@@ -11780,7 +11783,7 @@
     },
     "lemma": {
       "combined_charlm": {
-        "md5": "75fa01f9bf7122bf387be9ce6dccc6f3",
+        "md5": "f7894c34837b33af33c14abc7beb14b1",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11795,10 +11798,11 @@
             "package": "conll17"
           }
         ],
-        "alternate_md5": "70bab5124eb4ee27791706c24d69acd9"
+        "alternate_md5": "75fa01f9bf7122bf387be9ce6dccc6f3"
       },
       "combined_nocharlm": {
-        "md5": "125e25b3d16ed69168d5a2916b356bd3"
+        "md5": "bef1e95bbf9def0dfe2936f4984c7101",
+        "alternate_md5": "125e25b3d16ed69168d5a2916b356bd3"
       },
       "gsd_charlm": {
         "md5": "616f84eb1b05d475535000fd30bde7de",
@@ -11859,7 +11863,7 @@
     },
     "pos": {
       "combined_charlm": {
-        "md5": "07c50a2bebd3f19803447c44ba2ba1f7",
+        "md5": "039950459b993c9bc33df94db45f31da",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11873,19 +11877,21 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "07c50a2bebd3f19803447c44ba2ba1f7"
       },
       "combined_nocharlm": {
-        "md5": "3b69136126c01fd1db0dcfa8f8ebf4a5",
+        "md5": "ddc19cf74e4292263536b01d613eae82",
         "dependencies": [
           {
             "model": "pretrain",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "3b69136126c01fd1db0dcfa8f8ebf4a5"
       },
       "combined_rinna-roberta": {
-        "md5": "184b8ef7f23dfdeda6a9cbccf459b6b0",
+        "md5": "0adaa8712fb8088df68dd798f2074980",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11899,7 +11905,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "184b8ef7f23dfdeda6a9cbccf459b6b0"
       },
       "gsd_charlm": {
         "md5": "f031bf8d62d427a5cdf41c37ba755cb3",
@@ -11995,16 +12002,18 @@
     },
     "tokenize": {
       "combined_charlm": {
-        "md5": "c2627d35ada89cd314b6259dd6493f6d",
+        "md5": "53368ecae8cdf19043df0e3476399598",
         "dependencies": [
           {
             "model": "forward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "c2627d35ada89cd314b6259dd6493f6d"
       },
       "combined_nocharlm": {
-        "md5": "78300481703f4cbe0a9ba990eb2b42d2"
+        "md5": "003eaaf19addc363aff1ddecc99ab662",
+        "alternate_md5": "78300481703f4cbe0a9ba990eb2b42d2"
       },
       "gsd_charlm": {
         "md5": "99ade255a695165e09de6584f810497e",
@@ -12082,7 +12091,8 @@
         "depparse": "gsdluw_charlm"
       }
     },
-    "default_md5": "93cf83d07545813090071c17ad5c5d70",
+    "default_md5": "55bb284959efdfb7d1ccc7fcf6245b51",
+    "alternate_default_md5": "93cf83d07545813090071c17ad5c5d70",
     "lang_name": "Japanese"
   },
   "japanese": {
