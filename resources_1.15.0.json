@@ -5003,7 +5003,7 @@
         ]
       },
       "combined_bertin-roberta": {
-        "md5": "7cf4b393a9308a1630c79a904250cc36",
+        "md5": "a02fc84a57001b85c3eace2de164e030",
         "dependencies": [
           {
             "model": "pretrain",
@@ -5018,7 +5018,7 @@
             "package": "newswiki"
           }
         ],
-        "alternate_md5": "f6ffa2d4388f5423699cb541608ace41"
+        "alternate_md5": "7cf4b393a9308a1630c79a904250cc36"
       },
       "combined_charlm": {
         "md5": "fe4ecc242afe73d97fd78d9bc6c9030a",
