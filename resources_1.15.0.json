@@ -5021,7 +5021,7 @@
         "alternate_md5": "7cf4b393a9308a1630c79a904250cc36"
       },
       "combined_charlm": {
-        "md5": "fe4ecc242afe73d97fd78d9bc6c9030a",
+        "md5": "ff9aa0d4ba02ac8ae4d4a86e7ab1ca24",
         "dependencies": [
           {
             "model": "pretrain",
@@ -5036,17 +5036,17 @@
             "package": "newswiki"
           }
         ],
-        "alternate_md5": "13a02b3919a851805e4c43757e013c34"
+        "alternate_md5": "fe4ecc242afe73d97fd78d9bc6c9030a"
       },
       "combined_nocharlm": {
-        "md5": "9955c816296a1f8bd4cb4629dcc29aa9",
+        "md5": "84cbae2ba3a0361de00341a282e30a75",
         "dependencies": [
           {
             "model": "pretrain",
             "package": "conll17"
           }
         ],
-        "alternate_md5": "1b0d14590d77d21c03b6776ad9bd3d60"
+        "alternate_md5": "9955c816296a1f8bd4cb4629dcc29aa9"
       },
       "gsd_bertin-roberta": {
         "md5": "d7d601e24f0cfd168b309e09ad6385bd",
@@ -5248,8 +5248,8 @@
         "depparse": "gsd_charlm"
       }
     },
-    "default_md5": "c79b415663744529e10f1eaf6e616aae",
-    "alternate_default_md5": "0ac1c3f2d2fea1d5fec49638bee3ef8a",
+    "default_md5": "f2112784fae488f29c49b1bd7f8e8933",
+    "alternate_default_md5": "c79b415663744529e10f1eaf6e616aae",
     "lang_name": "Spanish"
   },
   "spanish": {
