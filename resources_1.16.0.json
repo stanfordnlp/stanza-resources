@@ -1017,11 +1017,106 @@
     "alias": "bg"
   },
   "bho": {
+    "depparse": {
+      "bhtb_nocharlm": {
+        "md5": "3b600177c978ed8bae66018987d91ea4",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "fasttext157"
+          }
+        ]
+      },
+      "combined_nocharlm": {
+        "md5": "a588f91aca1c350b47960bc7bd1874e0",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "fasttext157"
+          }
+        ]
+      }
+    },
+    "lemma": {
+      "bhtb_nocharlm": {
+        "md5": "a506a2ca2f46ac2dcd5347abf2224117"
+      },
+      "combined_nocharlm": {
+        "md5": "991ae30e3e85a2b51d41aa487ef6dd32"
+      }
+    },
+    "pos": {
+      "bhtb_nocharlm": {
+        "md5": "5148c6ed1ad34d4bd25083f7264602ca",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "fasttext157"
+          }
+        ]
+      },
+      "combined_nocharlm": {
+        "md5": "e71b8a664d99f505880da5fb6c9df556",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "fasttext157"
+          }
+        ]
+      }
+    },
     "pretrain": {
       "fasttext157": {
         "md5": "e17eb356fce440e4aa94ceb59d3b61f2"
       }
     },
+    "tokenize": {
+      "bhtb_nocharlm": {
+        "md5": "ae4f6f70dcba6e1e953f98c99fecdef9"
+      },
+      "combined_nocharlm": {
+        "md5": "d784b40bc572852513324866ff8babeb"
+      }
+    },
+    "default_processors": {
+      "tokenize": "combined_nocharlm",
+      "lemma": "combined_nocharlm",
+      "pos": "combined_nocharlm",
+      "depparse": "combined_nocharlm"
+    },
+    "packages": {
+      "default": {
+        "tokenize": "combined_nocharlm",
+        "lemma": "combined_nocharlm",
+        "pos": "combined_nocharlm",
+        "depparse": "combined_nocharlm"
+      },
+      "default_fast": {
+        "tokenize": "combined_nocharlm",
+        "lemma": "combined_nocharlm",
+        "pos": "combined_nocharlm",
+        "depparse": "combined_nocharlm"
+      },
+      "default_accurate": {
+        "tokenize": "combined_nocharlm",
+        "lemma": "combined_nocharlm",
+        "pos": "combined_nocharlm",
+        "depparse": "combined_nocharlm"
+      },
+      "bhtb": {
+        "tokenize": "bhtb_nocharlm",
+        "pos": "bhtb_nocharlm",
+        "lemma": "bhtb_nocharlm",
+        "depparse": "bhtb_nocharlm"
+      },
+      "combined": {
+        "tokenize": "combined_nocharlm",
+        "pos": "combined_nocharlm",
+        "lemma": "combined_nocharlm",
+        "depparse": "combined_nocharlm"
+      }
+    },
+    "default_md5": "386d1a13c578aed858406eb6e3219f19",
     "lang_name": "Bhojpuri"
   },
   "bhojpuri": {
