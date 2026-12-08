@@ -11700,7 +11700,7 @@
         ]
       },
       "alt_rinna-roberta": {
-        "md5": "db03b08da813b15eb867d6e20f0a2e1f",
+        "md5": "cfbfc19f533045875cf56889e35a4a58",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11714,7 +11714,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "db03b08da813b15eb867d6e20f0a2e1f"
       }
     },
     "depparse": {
@@ -11745,7 +11746,7 @@
         ]
       },
       "combined_rinna-roberta": {
-        "md5": "e5d581fd78cf274f45cf7e3ecc60d1a9",
+        "md5": "6521291e14324a2e0e7d95c9b12ddd53",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11759,7 +11760,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "e5d581fd78cf274f45cf7e3ecc60d1a9"
       },
       "gsd_charlm": {
         "md5": "6a1bab307823ebf30972e5703d979437",
@@ -11788,7 +11790,7 @@
         ]
       },
       "gsd_rinna-roberta": {
-        "md5": "a6d3c8eccd791c17677e059a5e6c5d3d",
+        "md5": "fac919c27ac38bd00353e0068a4c2ca8",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11802,7 +11804,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "a6d3c8eccd791c17677e059a5e6c5d3d"
       },
       "gsdluw_charlm": {
         "md5": "ea1c590d00b793672c4949689b2fd99c",
@@ -11831,7 +11834,7 @@
         ]
       },
       "gsdluw_rinna-roberta": {
-        "md5": "70b15ef7f7cb4661808f1114d2dfdb36",
+        "md5": "1396e9c54b8b3506c4a64659b83b6a12",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11845,7 +11848,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "70b15ef7f7cb4661808f1114d2dfdb36"
       }
     },
     "forward_charlm": {
@@ -11912,8 +11916,25 @@
       }
     },
     "ner": {
-      "gsd": {
+      "gsd_charlm": {
         "md5": "45e015a4107196aa4dacf29428f69fa8",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          },
+          {
+            "model": "forward_charlm",
+            "package": "conll17"
+          },
+          {
+            "model": "backward_charlm",
+            "package": "conll17"
+          }
+        ]
+      },
+      "gsd_rinna-roberta": {
+        "md5": "34c1c6d80e0bad7eaf966ccc308d87db",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11958,7 +11979,7 @@
         ]
       },
       "combined_rinna-roberta": {
-        "md5": "0adaa8712fb8088df68dd798f2074980",
+        "md5": "af6df9ed3e3d1e26e9246bce07a99865",
         "dependencies": [
           {
             "model": "pretrain",
@@ -11972,7 +11993,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "0adaa8712fb8088df68dd798f2074980"
       },
       "gsd_charlm": {
         "md5": "f031bf8d62d427a5cdf41c37ba755cb3",
@@ -12001,7 +12023,7 @@
         ]
       },
       "gsd_rinna-roberta": {
-        "md5": "c6a7cf3380e41ec388db363d0932e562",
+        "md5": "1fa2541b7658128010207508afc1735a",
         "dependencies": [
           {
             "model": "pretrain",
@@ -12015,7 +12037,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "c6a7cf3380e41ec388db363d0932e562"
       },
       "gsdluw_charlm": {
         "md5": "2ed668813146b53a76245e60752a415b",
@@ -12044,7 +12067,7 @@
         ]
       },
       "gsdluw_rinna-roberta": {
-        "md5": "2a97a3684b3cf77c0079fb44c5f3ee7c",
+        "md5": "22541b278b4fb08ce934e0b7a0c98155",
         "dependencies": [
           {
             "model": "pretrain",
@@ -12058,7 +12081,8 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "2a97a3684b3cf77c0079fb44c5f3ee7c"
       }
     },
     "pretrain": {
@@ -12109,7 +12133,7 @@
       "lemma": "combined_nocharlm",
       "pos": "combined_charlm",
       "depparse": "combined_charlm",
-      "ner": "gsd",
+      "ner": "gsd_charlm",
       "constituency": "alt_charlm"
     },
     "packages": {
@@ -12118,7 +12142,7 @@
         "lemma": "combined_nocharlm",
         "pos": "combined_charlm",
         "depparse": "combined_charlm",
-        "ner": "gsd",
+        "ner": "gsd_charlm",
         "constituency": "alt_charlm"
       },
       "default_fast": {
@@ -12126,14 +12150,14 @@
         "lemma": "combined_nocharlm",
         "pos": "combined_nocharlm",
         "depparse": "combined_nocharlm",
-        "ner": "gsd"
+        "ner": "gsd_charlm"
       },
       "default_accurate": {
         "tokenize": "combined_charlm",
         "lemma": "combined_charlm",
         "pos": "combined_rinna-roberta",
         "depparse": "combined_rinna-roberta",
-        "ner": "gsd",
+        "ner": "gsd_rinna-roberta",
         "constituency": "alt_rinna-roberta"
       },
       "combined": {
@@ -12155,7 +12179,8 @@
         "depparse": "gsdluw_charlm"
       }
     },
-    "default_md5": "55bb284959efdfb7d1ccc7fcf6245b51",
+    "default_md5": "99b87983085bf0e7a1e27fe156500e35",
+    "alternate_default_md5": "55bb284959efdfb7d1ccc7fcf6245b51",
     "lang_name": "Japanese"
   },
   "japanese": {
