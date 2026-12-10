@@ -3180,7 +3180,7 @@
         ]
       },
       "ptb3-revised_electra-large": {
-        "md5": "d17d7ebf61a9e6eff02b9db53a5dd293",
+        "md5": "020d9bd6280c1a9b36d84a9fc29cd538",
         "dependencies": [
           {
             "model": "pretrain",
@@ -3194,7 +3194,8 @@
             "model": "backward_charlm",
             "package": "1billion"
           }
-        ]
+        ],
+        "alternate_md5": "d17d7ebf61a9e6eff02b9db53a5dd293"
       },
       "ptb3_charlm": {
         "md5": "45d737c2172a5f8cb9324cc25af335f6",
@@ -3214,7 +3215,7 @@
         ]
       },
       "ptb3_electra-large": {
-        "md5": "020d9bd6280c1a9b36d84a9fc29cd538",
+        "md5": "caaf016de94948f50fcab2c6ff21d838",
         "dependencies": [
           {
             "model": "pretrain",
@@ -3229,7 +3230,7 @@
             "package": "1billion"
           }
         ],
-        "alternate_md5": "caaf016de94948f50fcab2c6ff21d838"
+        "alternate_md5": "020d9bd6280c1a9b36d84a9fc29cd538"
       }
     },
     "coref": {
@@ -4774,7 +4775,7 @@
       }
     },
     "default_md5": "0e39ce127ece77d9fe2b4817580349f2",
-    "model_version": "1.16.0.1",
+    "model_version": "1.16.0.2",
     "revisions": {
       "1.16.0": {
         "models": {
@@ -4798,9 +4799,49 @@
             }
           }
         }
+      },
+      "1.16.0.1": {
+        "models": {
+          "constituency": {
+            "ptb3-revised_electra-large": {
+              "md5": "d17d7ebf61a9e6eff02b9db53a5dd293",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "1billion"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "1billion"
+                }
+              ]
+            },
+            "ptb3_electra-large": {
+              "md5": "020d9bd6280c1a9b36d84a9fc29cd538",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "1billion"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "1billion"
+                }
+              ]
+            }
+          }
+        }
       }
     },
-    "alternate_model_version": "1.16.0",
+    "alternate_model_version": "1.16.0.1",
     "lang_name": "English"
   },
   "english": {
