@@ -13,7 +13,8 @@
         "langid": "ud"
       }
     },
-    "default_md5": "7435c5c56cb1301915f0156459320172"
+    "default_md5": "7435c5c56cb1301915f0156459320172",
+    "model_version": "1.16.0"
   },
   "ab": {
     "depparse": {
@@ -86,6 +87,7 @@
       }
     },
     "default_md5": "68c0369e70bd9acfb3e908d7dc516e2b",
+    "model_version": "1.16.0",
     "lang_name": "Abkhazian"
   },
   "abkhazian": {
@@ -254,6 +256,7 @@
       }
     },
     "default_md5": "c3c2fdb03e23bd8df2aeb39b6219d796",
+    "model_version": "1.16.0",
     "lang_name": "Afrikaans"
   },
   "afrikaans": {
@@ -412,6 +415,7 @@
       }
     },
     "default_md5": "9fab19beb1132912441b0dcadefecf73",
+    "model_version": "1.16.0",
     "lang_name": "Old_English"
   },
   "old_english": {
@@ -654,6 +658,7 @@
       }
     },
     "default_md5": "842bcf65aebab25f88c1bcc56a5ab6b4",
+    "model_version": "1.16.0",
     "lang_name": "Arabic"
   },
   "arabic": {
@@ -730,6 +735,7 @@
       }
     },
     "default_md5": "8dcaa173be81f16f2c7433ea13f2fda5",
+    "model_version": "1.16.0",
     "lang_name": "Assamese"
   },
   "assamese": {
@@ -809,6 +815,7 @@
       }
     },
     "default_md5": "86ea1cc357fbc4ef60cf8b42ce81c9c9",
+    "model_version": "1.16.0",
     "lang_name": "Belarusian"
   },
   "belarusian": {
@@ -1011,6 +1018,7 @@
       }
     },
     "default_md5": "0eb89118228be09b035ec0a63cce8a65",
+    "model_version": "1.16.0",
     "lang_name": "Bulgarian"
   },
   "bulgarian": {
@@ -1117,6 +1125,7 @@
       }
     },
     "default_md5": "386d1a13c578aed858406eb6e3219f19",
+    "model_version": "1.16.0",
     "lang_name": "Bhojpuri"
   },
   "bhojpuri": {
@@ -1133,6 +1142,7 @@
         "md5": "548ea247287e6c64fc75ea6d25efe961"
       }
     },
+    "model_version": "1.16.0",
     "lang_name": "Bengali"
   },
   "bengali": {
@@ -1183,6 +1193,7 @@
       }
     },
     "default_md5": "c7b70d38730d01980aa32a737f1f2aa1",
+    "model_version": "1.16.0",
     "lang_name": "Bororo"
   },
   "bororo": {
@@ -1259,6 +1270,7 @@
       }
     },
     "default_md5": "16c5365ad4e620a2d5908531f34889ba",
+    "model_version": "1.16.0",
     "lang_name": "Buryat"
   },
   "buryat": {
@@ -1362,6 +1374,7 @@
       }
     },
     "default_md5": "9ada35c45d20a79ac651ab955712572a",
+    "model_version": "1.16.0",
     "lang_name": "Catalan"
   },
   "catalan": {
@@ -1448,6 +1461,7 @@
       }
     },
     "default_md5": "1697c5823f09cf781f7a8fe74228d0bf",
+    "model_version": "1.16.0",
     "lang_name": "Sorani"
   },
   "sorani": {
@@ -1522,6 +1536,7 @@
       }
     },
     "default_md5": "678200ca01dca9f3c4bb17e53f007803",
+    "model_version": "1.16.0",
     "lang_name": "Coptic"
   },
   "coptic": {
@@ -1727,6 +1742,7 @@
       }
     },
     "default_md5": "9530b59eb5172c13011fa40938c0c5da",
+    "model_version": "1.16.0",
     "lang_name": "Czech"
   },
   "czech": {
@@ -1803,6 +1819,7 @@
       }
     },
     "default_md5": "db71dd26ef1d9902fc4f57eaddc08ab2",
+    "model_version": "1.16.0",
     "lang_name": "Old_Church_Slavonic"
   },
   "old_church_slavonic": {
@@ -1889,6 +1906,7 @@
       }
     },
     "default_md5": "47a3be734c58b43d4ea3489ec22a7c54",
+    "model_version": "1.16.0",
     "lang_name": "Welsh"
   },
   "welsh": {
@@ -2147,6 +2165,7 @@
       }
     },
     "default_md5": "68ef48b916dfb8873e2799ebd47408c7",
+    "model_version": "1.16.0",
     "lang_name": "Danish"
   },
   "danish": {
@@ -2754,6 +2773,7 @@
       }
     },
     "default_md5": "d7610972ba3901c81e12317a243062c0",
+    "model_version": "1.16.0",
     "lang_name": "German"
   },
   "german": {
@@ -2806,6 +2826,7 @@
       }
     },
     "default_md5": "8d23698b5c0c03a8d8c8430f41ed6477",
+    "model_version": "1.16.0",
     "lang_name": "Egyptian"
   },
   "egyptian": {
@@ -3122,6 +3143,7 @@
       }
     },
     "default_md5": "4d92ab8fb7804bb682c472060dc70d6c",
+    "model_version": "1.16.0",
     "lang_name": "Greek"
   },
   "greek": {
@@ -4751,6 +4773,7 @@
       }
     },
     "default_md5": "0e39ce127ece77d9fe2b4817580349f2",
+    "model_version": "1.16.0",
     "lang_name": "English"
   },
   "english": {
@@ -5327,6 +5350,7 @@
       }
     },
     "default_md5": "f2112784fae488f29c49b1bd7f8e8933",
+    "model_version": "1.16.0",
     "lang_name": "Spanish"
   },
   "spanish": {
@@ -5446,6 +5470,7 @@
       }
     },
     "default_md5": "2fdc7a44f6d7676f907c662a2123cd43",
+    "model_version": "1.16.0",
     "lang_name": "Estonian"
   },
   "estonian": {
@@ -5522,6 +5547,7 @@
       }
     },
     "default_md5": "446243ed47a436268f102fcf8d0d5940",
+    "model_version": "1.16.0",
     "lang_name": "Basque"
   },
   "basque": {
@@ -5876,6 +5902,7 @@
       }
     },
     "default_md5": "29f8d16ebaabe7ef278f4056361b9885",
+    "model_version": "1.16.0",
     "lang_name": "Persian"
   },
   "persian": {
@@ -6350,6 +6377,7 @@
       }
     },
     "default_md5": "5c033e544bcfbb81ab135f3bc5ba3741",
+    "model_version": "1.16.0",
     "lang_name": "Finnish"
   },
   "finnish": {
@@ -6431,6 +6459,7 @@
       }
     },
     "default_md5": "4a56d52d54c79a27f15e3bcb5a882c2f",
+    "model_version": "1.16.0",
     "lang_name": "Faroese"
   },
   "faroese": {
@@ -7424,6 +7453,7 @@
       }
     },
     "default_md5": "1d68653a7e1bbe220b3f1e1d0a2a07c6",
+    "model_version": "1.16.0",
     "lang_name": "French"
   },
   "french": {
@@ -7479,6 +7509,7 @@
       }
     },
     "default_md5": "99415480deb15bd9d933fc1056604f88",
+    "model_version": "1.16.0",
     "lang_name": "Middle_French"
   },
   "middle_french": {
@@ -7565,6 +7596,7 @@
       }
     },
     "default_md5": "4a92301a9f3f51ea74fb7099e5dd05b6",
+    "model_version": "1.16.0",
     "lang_name": "Old_French"
   },
   "old_french": {
@@ -7671,6 +7703,7 @@
       }
     },
     "default_md5": "fbbde5012b5e46b183da71705e3c44ad",
+    "model_version": "1.16.0",
     "lang_name": "Irish"
   },
   "irish": {
@@ -7763,6 +7796,7 @@
       }
     },
     "default_md5": "fd83c69986e6641b96ef1d4bca2f9627",
+    "model_version": "1.16.0",
     "lang_name": "Scottish_Gaelic"
   },
   "scottish_gaelic": {
@@ -7886,6 +7920,7 @@
       }
     },
     "default_md5": "f25631ef86f1a95f59a9444df55d71f7",
+    "model_version": "1.16.0",
     "lang_name": "Galician"
   },
   "galician": {
@@ -7965,6 +8000,7 @@
       }
     },
     "default_md5": "5e90bc1110ba65afb5f761c108f2e324",
+    "model_version": "1.16.0",
     "lang_name": "Gothic"
   },
   "gothic": {
@@ -8161,6 +8197,7 @@
       }
     },
     "default_md5": "c3330aa230aa44a340cf703fba074ca1",
+    "model_version": "1.16.0",
     "lang_name": "Ancient_Greek"
   },
   "ancient_greek": {
@@ -8247,6 +8284,7 @@
       }
     },
     "default_md5": "c3d0e8e25d26d3596c9eb5b957d39dc4",
+    "model_version": "1.16.0",
     "lang_name": "Manx"
   },
   "manx": {
@@ -8333,6 +8371,7 @@
       }
     },
     "default_md5": "0c5bfffe7b133dcc7e6d05efa23d908e",
+    "model_version": "1.16.0",
     "lang_name": "Ancient_Hebrew"
   },
   "ancient_hebrew": {
@@ -8948,6 +8987,7 @@
       }
     },
     "default_md5": "cc1610cd7219a98e8ec0e55e3e92afa0",
+    "model_version": "1.16.0",
     "lang_name": "Hebrew"
   },
   "hebrew": {
@@ -9262,6 +9302,7 @@
       }
     },
     "default_md5": "e041cb6749d944107fbe16d9fe23b2c4",
+    "model_version": "1.16.0",
     "lang_name": "Hindi"
   },
   "hindi": {
@@ -9359,6 +9400,7 @@
       }
     },
     "default_md5": "db5a5dfb81a4431b984bca930bbc6d8a",
+    "model_version": "1.16.0",
     "lang_name": "Croatian"
   },
   "croatian": {
@@ -9435,6 +9477,7 @@
       }
     },
     "default_md5": "42b6be721ada0b35f955a4fb32c3df10",
+    "model_version": "1.16.0",
     "lang_name": "Upper_Sorbian"
   },
   "upper_sorbian": {
@@ -9511,6 +9554,7 @@
       }
     },
     "default_md5": "8b4c52d8fd3e0a9d1a621e1973178de1",
+    "model_version": "1.16.0",
     "lang_name": "Haitian"
   },
   "haitian": {
@@ -9608,6 +9652,7 @@
       }
     },
     "default_md5": "5e7319dfa04941eb485bf7e72de42d57",
+    "model_version": "1.16.0",
     "lang_name": "Hungarian"
   },
   "hungarian": {
@@ -9788,6 +9833,7 @@
       }
     },
     "default_md5": "034ca2e064ba380ac886fd9c51ecad43",
+    "model_version": "1.16.0",
     "lang_name": "Armenian"
   },
   "armenian": {
@@ -9877,6 +9923,7 @@
       }
     },
     "default_md5": "818b6f749b5d3af92f6d99ee5adbb67a",
+    "model_version": "1.16.0",
     "lang_name": "Western_Armenian"
   },
   "western_armenian": {
@@ -10226,6 +10273,7 @@
       }
     },
     "default_md5": "feddc609570a9a6d99fd6ef3f0892fc7",
+    "model_version": "1.16.0",
     "lang_name": "Indonesian"
   },
   "indonesian": {
@@ -10379,6 +10427,7 @@
       }
     },
     "default_md5": "1e72e4e49bc34714e4d1b730d7dfcf88",
+    "model_version": "1.16.0",
     "lang_name": "Icelandic"
   },
   "icelandic": {
@@ -11670,6 +11719,7 @@
       }
     },
     "default_md5": "d44dda22335ee65637a206bacb3b0571",
+    "model_version": "1.16.0",
     "lang_name": "Italian"
   },
   "italian": {
@@ -11714,8 +11764,7 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ],
-        "alternate_md5": "db03b08da813b15eb867d6e20f0a2e1f"
+        ]
       }
     },
     "depparse": {
@@ -11760,8 +11809,7 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ],
-        "alternate_md5": "e5d581fd78cf274f45cf7e3ecc60d1a9"
+        ]
       },
       "gsd_charlm": {
         "md5": "6a1bab307823ebf30972e5703d979437",
@@ -11804,8 +11852,7 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ],
-        "alternate_md5": "a6d3c8eccd791c17677e059a5e6c5d3d"
+        ]
       },
       "gsdluw_charlm": {
         "md5": "ea1c590d00b793672c4949689b2fd99c",
@@ -11848,8 +11895,7 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ],
-        "alternate_md5": "70b15ef7f7cb4661808f1114d2dfdb36"
+        ]
       }
     },
     "forward_charlm": {
@@ -11993,8 +12039,7 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ],
-        "alternate_md5": "0adaa8712fb8088df68dd798f2074980"
+        ]
       },
       "gsd_charlm": {
         "md5": "f031bf8d62d427a5cdf41c37ba755cb3",
@@ -12037,8 +12082,7 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ],
-        "alternate_md5": "c6a7cf3380e41ec388db363d0932e562"
+        ]
       },
       "gsdluw_charlm": {
         "md5": "2ed668813146b53a76245e60752a415b",
@@ -12081,8 +12125,7 @@
             "model": "backward_charlm",
             "package": "conll17"
           }
-        ],
-        "alternate_md5": "2a97a3684b3cf77c0079fb44c5f3ee7c"
+        ]
       }
     },
     "pretrain": {
@@ -12180,7 +12223,7 @@
       }
     },
     "default_md5": "99b87983085bf0e7a1e27fe156500e35",
-    "alternate_default_md5": "55bb284959efdfb7d1ccc7fcf6245b51",
+    "model_version": "1.16.0",
     "lang_name": "Japanese"
   },
   "japanese": {
@@ -12333,6 +12376,7 @@
       }
     },
     "default_md5": "e60efda204d4f259a2705283f550af74",
+    "model_version": "1.16.0",
     "lang_name": "Georgian"
   },
   "georgian": {
@@ -12511,6 +12555,7 @@
       }
     },
     "default_md5": "396504fd5ece588a35b0bc7825412d77",
+    "model_version": "1.16.0",
     "lang_name": "Kazakh"
   },
   "kazakh": {
@@ -12634,6 +12679,7 @@
       }
     },
     "default_md5": "c4dfa25a4daa8620f046bfac8c959ed9",
+    "model_version": "1.16.0",
     "lang_name": "Northern_Kurdish"
   },
   "northern_kurdish": {
@@ -12773,6 +12819,7 @@
       }
     },
     "default_md5": "251447272e764519fca57ce5675b72dd",
+    "model_version": "1.16.0",
     "lang_name": "Korean"
   },
   "korean": {
@@ -12862,6 +12909,7 @@
       }
     },
     "default_md5": "e6752b994ca4aca5d20748f4d0c001d7",
+    "model_version": "1.16.0",
     "lang_name": "Komi_Zyrian"
   },
   "komi_zyrian": {
@@ -12938,6 +12986,7 @@
       }
     },
     "default_md5": "96abce6ec6eec5b870e3b81ebb60771d",
+    "model_version": "1.16.0",
     "lang_name": "Kyrgyz"
   },
   "kyrgyz": {
@@ -13196,6 +13245,7 @@
       }
     },
     "default_md5": "962e6718b51759f604568a27c782b20d",
+    "model_version": "1.16.0",
     "lang_name": "Latin"
   },
   "latin": {
@@ -13282,6 +13332,7 @@
       }
     },
     "default_md5": "d6cfbbb680472e0dc72a59054a18803a",
+    "model_version": "1.16.0",
     "lang_name": "Ligurian"
   },
   "ligurian": {
@@ -13391,6 +13442,7 @@
       }
     },
     "default_md5": "95de5d052eebde613e25b17e23042c26",
+    "model_version": "1.16.0",
     "lang_name": "Lithuanian"
   },
   "lithuanian": {
@@ -13467,6 +13519,7 @@
       }
     },
     "default_md5": "57a65f2169b10fa7d456fd7cb60f2f1b",
+    "model_version": "1.16.0",
     "lang_name": "Latvian"
   },
   "latvian": {
@@ -13543,6 +13596,7 @@
       }
     },
     "default_md5": "6268ec63d10e7776bc784cee8f3d5a27",
+    "model_version": "1.16.0",
     "lang_name": "Classical_Chinese"
   },
   "classical_chinese": {
@@ -13559,6 +13613,7 @@
         "md5": "4baf311f8055441ca2223cbd20a50c48"
       }
     },
+    "model_version": "1.16.0",
     "lang_name": "Malayalam"
   },
   "malayalam": {
@@ -13937,6 +13992,7 @@
       }
     },
     "default_md5": "14ca24b7395d217cae56632ffc84719a",
+    "model_version": "1.16.0",
     "lang_name": "Marathi"
   },
   "marathi": {
@@ -14029,6 +14085,7 @@
       }
     },
     "default_md5": "e7dcca7c4044d5d89f80815c1bd42cb8",
+    "model_version": "1.16.0",
     "lang_name": "Maltese"
   },
   "maltese": {
@@ -14099,6 +14156,7 @@
       }
     },
     "default_md5": "46f8318c45dab11eaaaea823718219d6",
+    "model_version": "1.16.0",
     "lang_name": "Myanmar"
   },
   "myanmar": {
@@ -14194,6 +14252,7 @@
       }
     },
     "default_md5": "b594e68d175ea2906b0b2258acffc387",
+    "model_version": "1.16.0",
     "lang_name": "Erzya"
   },
   "erzya": {
@@ -14246,6 +14305,7 @@
       }
     },
     "default_md5": "f159f1abb16d88879f487fe651e40ab8",
+    "model_version": "1.16.0",
     "lang_name": "Khoekhoe"
   },
   "khoekhoe": {
@@ -14428,6 +14488,7 @@
       }
     },
     "default_md5": "3cad6fabbdc19696795a9554e820b258",
+    "model_version": "1.16.0",
     "lang_name": "Norwegian"
   },
   "norwegian": {
@@ -14504,6 +14565,7 @@
       }
     },
     "default_md5": "152130651e418544cdceb3cd39b0948a",
+    "model_version": "1.16.0",
     "lang_name": "Low_Saxon"
   },
   "low_saxon": {
@@ -14969,6 +15031,7 @@
       }
     },
     "default_md5": "ebcde96e06ed59fa60c02fe62907f9a5",
+    "model_version": "1.16.0",
     "lang_name": "Dutch"
   },
   "dutch": {
@@ -15077,6 +15140,7 @@
       }
     },
     "default_md5": "3d16b1371b53bab59d8892379e39b357",
+    "model_version": "1.16.0",
     "lang_name": "Norwegian_Nynorsk"
   },
   "norwegian_nynorsk": {
@@ -15163,6 +15227,7 @@
       }
     },
     "default_md5": "c99660d4d0b2b90a64ff74dee3cce8e6",
+    "model_version": "1.16.0",
     "lang_name": "Occitan"
   },
   "occitan": {
@@ -15263,6 +15328,7 @@
       }
     },
     "default_md5": "274ed20a5fbcd11dc966438f109d3e9b",
+    "model_version": "1.16.0",
     "lang_name": "Odia"
   },
   "odia": {
@@ -15358,6 +15424,7 @@
       }
     },
     "default_md5": "233fe8807fccc24db9aaacfaf5f52671",
+    "model_version": "1.16.0",
     "lang_name": "Old_East_Slavic"
   },
   "old_east_slavic": {
@@ -15481,6 +15548,7 @@
       }
     },
     "default_md5": "ecc31bb06cf51c3cf4128e89c2fe5fb2",
+    "model_version": "1.16.0",
     "lang_name": "Ottoman_Turkish"
   },
   "ottoman_turkish": {
@@ -15610,6 +15678,7 @@
       }
     },
     "default_md5": "95be433e619e9a0c44e11d8ed35b0e28",
+    "model_version": "1.16.0",
     "lang_name": "Punjabi"
   },
   "punjabi": {
@@ -15657,6 +15726,7 @@
       }
     },
     "default_md5": "b93286244ac5879c2122b344a80b8979",
+    "model_version": "1.16.0",
     "lang_name": "Naija"
   },
   "naija": {
@@ -16144,6 +16214,7 @@
       }
     },
     "default_md5": "fb73bc6e8f0c4cdad47c269008a3a509",
+    "model_version": "1.16.0",
     "lang_name": "Polish"
   },
   "polish": {
@@ -16191,6 +16262,7 @@
       }
     },
     "default_md5": "faa33111d15376a8f72affc82897a0a1",
+    "model_version": "1.16.0",
     "lang_name": "Old_Occitan"
   },
   "old_occitan": {
@@ -16202,6 +16274,7 @@
         "md5": "f460d8770b4e99747c9b7b28619f9a9f"
       }
     },
+    "model_version": "1.16.0",
     "lang_name": "Pashto"
   },
   "pashto": {
@@ -17050,6 +17123,7 @@
       }
     },
     "default_md5": "126b811b98c0ee0e5f9fe7965f5a39a2",
+    "model_version": "1.16.0",
     "lang_name": "Portuguese"
   },
   "portuguese": {
@@ -17105,6 +17179,7 @@
       }
     },
     "default_md5": "68a94f402defded84202ce00c4036c2c",
+    "model_version": "1.16.0",
     "lang_name": "Maghrebi_Arabic_French"
   },
   "maghrebi_arabic_french": {
@@ -17149,6 +17224,7 @@
       }
     },
     "default_md5": "8ce1ede7a57329df36cb212e8ab67324",
+    "model_version": "1.16.0",
     "lang_name": "Pomak"
   },
   "pomak": {
@@ -17201,6 +17277,7 @@
       }
     },
     "default_md5": "35ce90269c859fe22374bc8936345ee1",
+    "model_version": "1.16.0",
     "lang_name": "Turkish_German"
   },
   "turkish_german": {
@@ -17337,6 +17414,7 @@
       }
     },
     "default_md5": "4266381859223fac9c3128d659200cd1",
+    "model_version": "1.16.0",
     "lang_name": "Romanian"
   },
   "romanian": {
@@ -17916,6 +17994,7 @@
       }
     },
     "default_md5": "bbc2ff44db2f821bff06fafcb8c9ee43",
+    "model_version": "1.16.0",
     "lang_name": "Russian"
   },
   "russian": {
@@ -17995,6 +18074,7 @@
       }
     },
     "default_md5": "666672e4a002e2aaa1971f8e12f320bc",
+    "model_version": "1.16.0",
     "lang_name": "Sanskrit"
   },
   "sanskrit": {
@@ -18050,6 +18130,7 @@
       }
     },
     "default_md5": "f55df7872440f3a77f33cedbb368e20b",
+    "model_version": "1.16.0",
     "lang_name": "Zaar"
   },
   "zaar": {
@@ -18231,6 +18312,7 @@
       }
     },
     "default_md5": "9ca9309c7a9dff2f7bff434900edaf8f",
+    "model_version": "1.16.0",
     "lang_name": "Sindhi"
   },
   "sindhi": {
@@ -18286,6 +18368,7 @@
       }
     },
     "default_md5": "5c8693098ed8a79f7a772d9f755ffdef",
+    "model_version": "1.16.0",
     "lang_name": "Southern_Kurdish"
   },
   "southern_kurdish": {
@@ -18302,6 +18385,7 @@
         "md5": "d56433f936dfd8922ca81e66787c198f"
       }
     },
+    "model_version": "1.16.0",
     "lang_name": "Sinhala"
   },
   "sinhala": {
@@ -18394,6 +18478,7 @@
       }
     },
     "default_md5": "a486aa7429e0eb8d0a289128ad2cbdc0",
+    "model_version": "1.16.0",
     "lang_name": "Slovak"
   },
   "slovak": {
@@ -18850,6 +18935,7 @@
       }
     },
     "default_md5": "32c5280c88fa2293650a9e55d6c649f0",
+    "model_version": "1.16.0",
     "lang_name": "Slovenian"
   },
   "slovenian": {
@@ -18926,6 +19012,7 @@
       }
     },
     "default_md5": "d681f38c3d00cbfbc021bef0a3198cf1",
+    "model_version": "1.16.0",
     "lang_name": "North_Sami"
   },
   "north_sami": {
@@ -19049,6 +19136,7 @@
       }
     },
     "default_md5": "12bf0a343d51bbc6460fe23ded5a542d",
+    "model_version": "1.16.0",
     "lang_name": "Albanian"
   },
   "albanian": {
@@ -19143,6 +19231,7 @@
       }
     },
     "default_md5": "8f96648d3e943d32d50761381cf868da",
+    "model_version": "1.16.0",
     "lang_name": "Serbian"
   },
   "serbian": {
@@ -19479,6 +19568,7 @@
       }
     },
     "default_md5": "9a4ee61eb58048a3709aec84e87eeec8",
+    "model_version": "1.16.0",
     "lang_name": "Swedish"
   },
   "swedish": {
@@ -19600,6 +19690,7 @@
       }
     },
     "default_md5": "5c1c34f8d9ca433f82dccd820b218fc5",
+    "model_version": "1.16.0",
     "lang_name": "Tamil"
   },
   "tamil": {
@@ -19810,6 +19901,7 @@
       }
     },
     "default_md5": "101187cb5a5ea6103413e147cb0ca9d0",
+    "model_version": "1.16.0",
     "lang_name": "Telugu"
   },
   "telugu": {
@@ -20000,6 +20092,7 @@
       }
     },
     "default_md5": "30d1e1712830678b3499d0b6127593db",
+    "model_version": "1.16.0",
     "lang_name": "Thai"
   },
   "thai": {
@@ -20909,6 +21002,7 @@
       }
     },
     "default_md5": "eb5f98fea384238e65c5aa7c9e8fbeaf",
+    "model_version": "1.16.0",
     "lang_name": "Turkish"
   },
   "turkish": {
@@ -20985,6 +21079,7 @@
       }
     },
     "default_md5": "59f0181692093c1c735cfe019db8ed3d",
+    "model_version": "1.16.0",
     "lang_name": "Uyghur"
   },
   "uyghur": {
@@ -21249,6 +21344,7 @@
       }
     },
     "default_md5": "6b2fa174894644c95eb8eff8875f9d4b",
+    "model_version": "1.16.0",
     "lang_name": "Ukrainian"
   },
   "ukrainian": {
@@ -21367,6 +21463,7 @@
       }
     },
     "default_md5": "50e837582a9d824311f06bdb91f2d6a0",
+    "model_version": "1.16.0",
     "lang_name": "Urdu"
   },
   "urdu": {
@@ -21446,6 +21543,7 @@
       }
     },
     "default_md5": "ad54286a78deb0c398f4fdc75c6eb432",
+    "model_version": "1.16.0",
     "lang_name": "Uzbek"
   },
   "uzbek": {
@@ -21743,6 +21841,7 @@
       }
     },
     "default_md5": "e9d59c104a27aa16204578b969b398c6",
+    "model_version": "1.16.0",
     "lang_name": "Vietnamese"
   },
   "vietnamese": {
@@ -21829,6 +21928,7 @@
       }
     },
     "default_md5": "83ef6e8c5f1b3cd1d00a4abe8b5d82ef",
+    "model_version": "1.16.0",
     "lang_name": "Wolof"
   },
   "wolof": {
@@ -21871,6 +21971,7 @@
       }
     },
     "default_md5": "c31341542ab0f77db40132589b6af648",
+    "model_version": "1.16.0",
     "lang_name": "Shanghainese"
   },
   "shanghainese": {
@@ -21960,6 +22061,7 @@
       }
     },
     "default_md5": "55c2c01781986109ffa71cd3cb66e177",
+    "model_version": "1.16.0",
     "lang_name": "Classical_Armenian"
   },
   "classical_armenian": {
@@ -22046,6 +22148,7 @@
       }
     },
     "default_md5": "cb76275beb5573cddc023536a5164f11",
+    "model_version": "1.16.0",
     "lang_name": "Yiddish"
   },
   "yiddish": {
@@ -22101,6 +22204,7 @@
       }
     },
     "default_md5": "25b69c43e8b3709ba15de65bd2b448b1",
+    "model_version": "1.16.0",
     "lang_name": "Nheengatu"
   },
   "nheengatu": {
@@ -22402,6 +22506,7 @@
       }
     },
     "default_md5": "1defb798f1396f0b50a42b5854322d25",
+    "model_version": "1.16.0",
     "lang_name": "Simplified_Chinese"
   },
   "simplified_chinese": {
@@ -22478,6 +22583,7 @@
       }
     },
     "default_md5": "516a7416d454e7c93bf125093e5692f7",
+    "model_version": "1.16.0",
     "lang_name": "Traditional_Chinese"
   },
   "traditional_chinese": {
@@ -22564,6 +22670,7 @@
       }
     },
     "default_md5": "1650d015f32e68290444bbf614c3ad68",
+    "model_version": "1.16.0",
     "lang_name": "Zazaki"
   },
   "zazaki": {
