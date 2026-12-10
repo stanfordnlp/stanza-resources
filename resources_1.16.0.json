@@ -3214,7 +3214,7 @@
         ]
       },
       "ptb3_electra-large": {
-        "md5": "caaf016de94948f50fcab2c6ff21d838",
+        "md5": "020d9bd6280c1a9b36d84a9fc29cd538",
         "dependencies": [
           {
             "model": "pretrain",
@@ -3228,7 +3228,8 @@
             "model": "backward_charlm",
             "package": "1billion"
           }
-        ]
+        ],
+        "alternate_md5": "caaf016de94948f50fcab2c6ff21d838"
       }
     },
     "coref": {
@@ -4773,7 +4774,33 @@
       }
     },
     "default_md5": "0e39ce127ece77d9fe2b4817580349f2",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "constituency": {
+            "ptb3_electra-large": {
+              "md5": "caaf016de94948f50fcab2c6ff21d838",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "1billion"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "1billion"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "English"
   },
   "english": {
