@@ -13698,7 +13698,7 @@
     },
     "depparse": {
       "cmupan_charlm": {
-        "md5": "a26e9c889a25fd55d64cfef38de0cb01",
+        "md5": "4c41ad1250075972bf6bde4946332f21",
         "dependencies": [
           {
             "model": "pretrain",
@@ -13712,10 +13712,11 @@
             "model": "backward_charlm",
             "package": "l3cube"
           }
-        ]
+        ],
+        "alternate_md5": "a26e9c889a25fd55d64cfef38de0cb01"
       },
       "cmupan_l3cube-marathi-roberta": {
-        "md5": "3af24a4c059c4537d4f86e2c82a22f7f",
+        "md5": "9e440ecf7571c5c2ab91859b50a247fa",
         "dependencies": [
           {
             "model": "pretrain",
@@ -13729,16 +13730,18 @@
             "model": "backward_charlm",
             "package": "l3cube"
           }
-        ]
+        ],
+        "alternate_md5": "3af24a4c059c4537d4f86e2c82a22f7f"
       },
       "cmupan_nocharlm": {
-        "md5": "993888b38145f08d7ae760d3493528e1",
+        "md5": "c785bee039f1bb021c56b9fd7427844a",
         "dependencies": [
           {
             "model": "pretrain",
             "package": "fasttextwiki"
           }
-        ]
+        ],
+        "alternate_md5": "993888b38145f08d7ae760d3493528e1"
       },
       "ufal_charlm": {
         "md5": "f00bdaadff6aa6d455a766a4572f07c9",
@@ -13791,7 +13794,7 @@
     },
     "lemma": {
       "cmupan_charlm": {
-        "md5": "eb094a6c7dc36d298901d65dfd968936",
+        "md5": "c7057a678edcb61bba124ac2e718d2ca",
         "dependencies": [
           {
             "model": "forward_charlm",
@@ -13801,10 +13804,12 @@
             "model": "backward_charlm",
             "package": "l3cube"
           }
-        ]
+        ],
+        "alternate_md5": "eb094a6c7dc36d298901d65dfd968936"
       },
       "cmupan_nocharlm": {
-        "md5": "cd1cfbba801b061ff17a8bfb9cbd425d"
+        "md5": "ef8e3f36934e0240a13132d7c8db8453",
+        "alternate_md5": "cd1cfbba801b061ff17a8bfb9cbd425d"
       },
       "ufal_charlm": {
         "md5": "dade2d76e11ae5bcf70c7b30d18efe1a",
@@ -13849,7 +13854,7 @@
     },
     "pos": {
       "cmupan_charlm": {
-        "md5": "e3060f49f14f348940aa1dc4cda71329",
+        "md5": "e5da9970027d63da072a72624af79be1",
         "dependencies": [
           {
             "model": "pretrain",
@@ -13863,10 +13868,11 @@
             "model": "backward_charlm",
             "package": "l3cube"
           }
-        ]
+        ],
+        "alternate_md5": "e3060f49f14f348940aa1dc4cda71329"
       },
       "cmupan_l3cube-marathi-roberta": {
-        "md5": "70610f6904d96b3af8b4288af92559bf",
+        "md5": "b9fbcc44a8289d85e02a1a22d73d5bca",
         "dependencies": [
           {
             "model": "pretrain",
@@ -13880,16 +13886,18 @@
             "model": "backward_charlm",
             "package": "l3cube"
           }
-        ]
+        ],
+        "alternate_md5": "70610f6904d96b3af8b4288af92559bf"
       },
       "cmupan_nocharlm": {
-        "md5": "bb6c75c2d021c55b25a1e63f243a1833",
+        "md5": "c1615be0e227a0c4843abe8f07c96794",
         "dependencies": [
           {
             "model": "pretrain",
             "package": "fasttextwiki"
           }
-        ]
+        ],
+        "alternate_md5": "bb6c75c2d021c55b25a1e63f243a1833"
       },
       "ufal_charlm": {
         "md5": "c31e2fe14a703a9e3a79a1e157bbc65b",
@@ -13984,16 +13992,18 @@
     },
     "tokenize": {
       "cmupan_charlm": {
-        "md5": "c6befb470c01796cb5e78a3757e9afce",
+        "md5": "5474803a445203e38c4474ac0553eac4",
         "dependencies": [
           {
             "model": "forward_charlm",
             "package": "l3cube"
           }
-        ]
+        ],
+        "alternate_md5": "c6befb470c01796cb5e78a3757e9afce"
       },
       "cmupan_nocharlm": {
-        "md5": "646fb807e8c00a8a7da02798f36b421e"
+        "md5": "e042c27946bd4ffe3970be04fafd3f48",
+        "alternate_md5": "646fb807e8c00a8a7da02798f36b421e"
       },
       "ufal_charlm": {
         "md5": "e4fd9279d25f9968270d1a53411735f1",
@@ -14009,39 +14019,35 @@
       }
     },
     "default_processors": {
-      "tokenize": "ufal_nocharlm",
-      "mwt": "ufal",
-      "lemma": "ufal_nocharlm",
-      "pos": "ufal_charlm",
-      "depparse": "ufal_charlm",
+      "tokenize": "cmupan_nocharlm",
+      "lemma": "cmupan_nocharlm",
+      "pos": "cmupan_charlm",
+      "depparse": "cmupan_charlm",
       "ner": "l3cube",
       "sentiment": "l3cube_charlm"
     },
     "packages": {
       "default": {
-        "tokenize": "ufal_nocharlm",
-        "mwt": "ufal",
-        "lemma": "ufal_nocharlm",
-        "pos": "ufal_charlm",
-        "depparse": "ufal_charlm",
+        "tokenize": "cmupan_nocharlm",
+        "lemma": "cmupan_nocharlm",
+        "pos": "cmupan_charlm",
+        "depparse": "cmupan_charlm",
         "ner": "l3cube",
         "sentiment": "l3cube_charlm"
       },
       "default_fast": {
-        "tokenize": "ufal_nocharlm",
-        "mwt": "ufal",
-        "lemma": "ufal_nocharlm",
-        "pos": "ufal_nocharlm",
-        "depparse": "ufal_nocharlm",
+        "tokenize": "cmupan_nocharlm",
+        "lemma": "cmupan_nocharlm",
+        "pos": "cmupan_nocharlm",
+        "depparse": "cmupan_nocharlm",
         "ner": "l3cube",
         "sentiment": "l3cube_charlm"
       },
       "default_accurate": {
-        "tokenize": "ufal_charlm",
-        "mwt": "ufal",
-        "lemma": "ufal_charlm",
-        "pos": "ufal_l3cube-marathi-roberta",
-        "depparse": "ufal_l3cube-marathi-roberta",
+        "tokenize": "cmupan_charlm",
+        "lemma": "cmupan_charlm",
+        "pos": "cmupan_l3cube-marathi-roberta",
+        "depparse": "cmupan_l3cube-marathi-roberta",
         "ner": "l3cube",
         "sentiment": "l3cube_l3cube-marathi-roberta"
       },
@@ -14059,8 +14065,192 @@
         "depparse": "ufal_charlm"
       }
     },
-    "default_md5": "14ca24b7395d217cae56632ffc84719a",
-    "model_version": "1.16.0",
+    "default_md5": "05d85b327c8f60dbd368d7dd7037782d",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "cmupan_charlm": {
+              "md5": "a26e9c889a25fd55d64cfef38de0cb01",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttextwiki"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "l3cube"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "l3cube"
+                }
+              ]
+            },
+            "cmupan_l3cube-marathi-roberta": {
+              "md5": "3af24a4c059c4537d4f86e2c82a22f7f",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttextwiki"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "l3cube"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "l3cube"
+                }
+              ]
+            },
+            "cmupan_nocharlm": {
+              "md5": "993888b38145f08d7ae760d3493528e1",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttextwiki"
+                }
+              ]
+            }
+          },
+          "lemma": {
+            "cmupan_charlm": {
+              "md5": "eb094a6c7dc36d298901d65dfd968936",
+              "dependencies": [
+                {
+                  "model": "forward_charlm",
+                  "package": "l3cube"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "l3cube"
+                }
+              ]
+            },
+            "cmupan_nocharlm": {
+              "md5": "cd1cfbba801b061ff17a8bfb9cbd425d"
+            }
+          },
+          "pos": {
+            "cmupan_charlm": {
+              "md5": "e3060f49f14f348940aa1dc4cda71329",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttextwiki"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "l3cube"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "l3cube"
+                }
+              ]
+            },
+            "cmupan_l3cube-marathi-roberta": {
+              "md5": "70610f6904d96b3af8b4288af92559bf",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttextwiki"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "l3cube"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "l3cube"
+                }
+              ]
+            },
+            "cmupan_nocharlm": {
+              "md5": "bb6c75c2d021c55b25a1e63f243a1833",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttextwiki"
+                }
+              ]
+            }
+          },
+          "tokenize": {
+            "cmupan_charlm": {
+              "md5": "c6befb470c01796cb5e78a3757e9afce",
+              "dependencies": [
+                {
+                  "model": "forward_charlm",
+                  "package": "l3cube"
+                }
+              ]
+            },
+            "cmupan_nocharlm": {
+              "md5": "646fb807e8c00a8a7da02798f36b421e"
+            }
+          }
+        },
+        "fields": {
+          "default_processors": {
+            "tokenize": "ufal_nocharlm",
+            "mwt": "ufal",
+            "lemma": "ufal_nocharlm",
+            "pos": "ufal_charlm",
+            "depparse": "ufal_charlm",
+            "ner": "l3cube",
+            "sentiment": "l3cube_charlm"
+          },
+          "packages": {
+            "default": {
+              "tokenize": "ufal_nocharlm",
+              "mwt": "ufal",
+              "lemma": "ufal_nocharlm",
+              "pos": "ufal_charlm",
+              "depparse": "ufal_charlm",
+              "ner": "l3cube",
+              "sentiment": "l3cube_charlm"
+            },
+            "default_fast": {
+              "tokenize": "ufal_nocharlm",
+              "mwt": "ufal",
+              "lemma": "ufal_nocharlm",
+              "pos": "ufal_nocharlm",
+              "depparse": "ufal_nocharlm",
+              "ner": "l3cube",
+              "sentiment": "l3cube_charlm"
+            },
+            "default_accurate": {
+              "tokenize": "ufal_charlm",
+              "mwt": "ufal",
+              "lemma": "ufal_charlm",
+              "pos": "ufal_l3cube-marathi-roberta",
+              "depparse": "ufal_l3cube-marathi-roberta",
+              "ner": "l3cube",
+              "sentiment": "l3cube_l3cube-marathi-roberta"
+            },
+            "cmupan": {
+              "tokenize": "cmupan_nocharlm",
+              "pos": "cmupan_charlm",
+              "lemma": "cmupan_nocharlm",
+              "depparse": "cmupan_charlm"
+            },
+            "ufal": {
+              "tokenize": "ufal_nocharlm",
+              "mwt": "ufal",
+              "pos": "ufal_charlm",
+              "lemma": "ufal_nocharlm",
+              "depparse": "ufal_charlm"
+            }
+          },
+          "default_md5": "14ca24b7395d217cae56632ffc84719a"
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
+    "alternate_default_md5": "14ca24b7395d217cae56632ffc84719a",
     "lang_name": "Marathi"
   },
   "marathi": {
