@@ -23020,7 +23020,7 @@
           }
         ]
       },
-      "ctb-51_electra-large": {
+      "ctb-51_hfl-chinese-electra-large": {
         "md5": "d9a44db3c285c7e8673827cd75d9a1a1",
         "dependencies": [
           {
@@ -23056,7 +23056,7 @@
           }
         ]
       },
-      "gsdsimp_electra-large": {
+      "gsdsimp_hfl-chinese-electra-large": {
         "md5": "44d8c0c09ba303c09e6e9609556c3e3f",
         "dependencies": [
           {
@@ -23107,7 +23107,7 @@
       }
     },
     "ner": {
-      "ontonotes_electra-large": {
+      "ontonotes_hfl-chinese-electra-large": {
         "md5": "37de2caebd2903d8709f3c9d78b4c0e2",
         "dependencies": [
           {
@@ -23160,7 +23160,7 @@
           }
         ]
       },
-      "gsdsimp_electra-large": {
+      "gsdsimp_hfl-chinese-electra-large": {
         "md5": "be3895f4a3a1f53910aa273304e090d6",
         "dependencies": [
           {
@@ -23216,7 +23216,7 @@
           }
         ]
       },
-      "ren_electra-large": {
+      "ren_hfl-chinese-electra-large": {
         "md5": "85461fc5ada930e1989e6ba7f787ee17",
         "dependencies": [
           {
@@ -23278,11 +23278,11 @@
       "default_accurate": {
         "tokenize": "gsdsimp_charlm",
         "lemma": "gsdsimp_charlm",
-        "pos": "gsdsimp_electra-large",
-        "depparse": "gsdsimp_electra-large",
+        "pos": "gsdsimp_hfl-chinese-electra-large",
+        "depparse": "gsdsimp_hfl-chinese-electra-large",
         "ner": "ontonotes",
-        "sentiment": "ren_electra-large",
-        "constituency": "ctb-51_electra-large"
+        "sentiment": "ren_hfl-chinese-electra-large",
+        "constituency": "ctb-51_hfl-chinese-electra-large"
       },
       "gsdsimp": {
         "tokenize": "gsdsimp_nocharlm",
@@ -23292,7 +23292,150 @@
       }
     },
     "default_md5": "1defb798f1396f0b50a42b5854322d25",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "constituency": {
+            "ctb-51_electra-large": {
+              "md5": "d9a44db3c285c7e8673827cd75d9a1a1",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttext157"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "gigaword"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "gigaword"
+                }
+              ]
+            },
+            "ctb-51_hfl-chinese-electra-large": null
+          },
+          "depparse": {
+            "gsdsimp_electra-large": {
+              "md5": "44d8c0c09ba303c09e6e9609556c3e3f",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttext157"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "gigaword"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "gigaword"
+                }
+              ]
+            },
+            "gsdsimp_hfl-chinese-electra-large": null
+          },
+          "ner": {
+            "ontonotes_electra-large": {
+              "md5": "37de2caebd2903d8709f3c9d78b4c0e2",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttext157"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "gigaword"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "gigaword"
+                }
+              ]
+            },
+            "ontonotes_hfl-chinese-electra-large": null
+          },
+          "pos": {
+            "gsdsimp_electra-large": {
+              "md5": "be3895f4a3a1f53910aa273304e090d6",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttext157"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "gigaword"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "gigaword"
+                }
+              ]
+            },
+            "gsdsimp_hfl-chinese-electra-large": null
+          },
+          "sentiment": {
+            "ren_electra-large": {
+              "md5": "85461fc5ada930e1989e6ba7f787ee17",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "fasttext157"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "gigaword"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "gigaword"
+                }
+              ]
+            },
+            "ren_hfl-chinese-electra-large": null
+          }
+        },
+        "fields": {
+          "packages": {
+            "default": {
+              "tokenize": "gsdsimp_nocharlm",
+              "lemma": "gsdsimp_nocharlm",
+              "pos": "gsdsimp_charlm",
+              "depparse": "gsdsimp_charlm",
+              "ner": "ontonotes",
+              "sentiment": "ren_charlm",
+              "constituency": "ctb-51_charlm"
+            },
+            "default_fast": {
+              "tokenize": "gsdsimp_nocharlm",
+              "lemma": "gsdsimp_nocharlm",
+              "pos": "gsdsimp_nocharlm",
+              "depparse": "gsdsimp_nocharlm",
+              "ner": "ontonotes",
+              "sentiment": "ren_charlm"
+            },
+            "default_accurate": {
+              "tokenize": "gsdsimp_charlm",
+              "lemma": "gsdsimp_charlm",
+              "pos": "gsdsimp_electra-large",
+              "depparse": "gsdsimp_electra-large",
+              "ner": "ontonotes",
+              "sentiment": "ren_electra-large",
+              "constituency": "ctb-51_electra-large"
+            },
+            "gsdsimp": {
+              "tokenize": "gsdsimp_nocharlm",
+              "pos": "gsdsimp_charlm",
+              "lemma": "gsdsimp_nocharlm",
+              "depparse": "gsdsimp_charlm"
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Simplified_Chinese"
   },
   "simplified_chinese": {
