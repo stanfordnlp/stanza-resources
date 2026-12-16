@@ -9644,6 +9644,15 @@
             "package": "conll17"
           }
         ]
+      },
+      "szeged_sztaki-hubert": {
+        "md5": "633e173b11cd9817d29f1ef1122a0918",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          }
+        ]
       }
     },
     "lemma": {
@@ -9665,6 +9674,15 @@
     "pos": {
       "szeged_nocharlm": {
         "md5": "03b7ea7b69eaac678d86cee78e12ab4f",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          }
+        ]
+      },
+      "szeged_sztaki-hubert": {
+        "md5": "accee2d31b4602d9da994a38552ee53c",
         "dependencies": [
           {
             "model": "pretrain",
@@ -9708,8 +9726,8 @@
       "default_accurate": {
         "tokenize": "szeged_nocharlm",
         "lemma": "szeged_nocharlm",
-        "pos": "szeged_nocharlm",
-        "depparse": "szeged_nocharlm",
+        "pos": "szeged_sztaki-hubert",
+        "depparse": "szeged_sztaki-hubert",
         "ner": "combined"
       },
       "szeged": {
@@ -9720,7 +9738,51 @@
       }
     },
     "default_md5": "5e7319dfa04941eb485bf7e72de42d57",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "szeged_sztaki-hubert": null
+          },
+          "pos": {
+            "szeged_sztaki-hubert": null
+          }
+        },
+        "fields": {
+          "packages": {
+            "default": {
+              "tokenize": "szeged_nocharlm",
+              "lemma": "szeged_nocharlm",
+              "pos": "szeged_nocharlm",
+              "depparse": "szeged_nocharlm",
+              "ner": "combined"
+            },
+            "default_fast": {
+              "tokenize": "szeged_nocharlm",
+              "lemma": "szeged_nocharlm",
+              "pos": "szeged_nocharlm",
+              "depparse": "szeged_nocharlm",
+              "ner": "combined"
+            },
+            "default_accurate": {
+              "tokenize": "szeged_nocharlm",
+              "lemma": "szeged_nocharlm",
+              "pos": "szeged_nocharlm",
+              "depparse": "szeged_nocharlm",
+              "ner": "combined"
+            },
+            "szeged": {
+              "tokenize": "szeged_nocharlm",
+              "pos": "szeged_nocharlm",
+              "lemma": "szeged_nocharlm",
+              "depparse": "szeged_nocharlm"
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Hungarian"
   },
   "hungarian": {
