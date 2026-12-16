@@ -10587,7 +10587,7 @@
           }
         ]
       },
-      "turin_electra": {
+      "turin_dbmdz-italian-electra": {
         "md5": "84e085dbebf0a0fd9f729f74d45688a9",
         "dependencies": [
           {
@@ -10621,7 +10621,7 @@
           }
         ]
       },
-      "vit_electra": {
+      "vit_dbmdz-italian-electra": {
         "md5": "0f24f4c426c3a3ec68ebb65cdd984c59",
         "dependencies": [
           {
@@ -10657,7 +10657,7 @@
           }
         ]
       },
-      "combined_electra": {
+      "combined_dbmdz-italian-electra": {
         "md5": "d9f3af9d52d1ff6f842d5029cc2c2101",
         "dependencies": [
           {
@@ -10700,7 +10700,7 @@
           }
         ]
       },
-      "isdt_electra": {
+      "isdt_dbmdz-italian-electra": {
         "md5": "36d90c868868c8c2825d33f049ff19f6",
         "dependencies": [
           {
@@ -10743,7 +10743,7 @@
           }
         ]
       },
-      "markit_electra": {
+      "markit_dbmdz-italian-electra": {
         "md5": "370a5558922ba5075aad9ddd4a3104c8",
         "dependencies": [
           {
@@ -10786,7 +10786,7 @@
           }
         ]
       },
-      "old_electra": {
+      "old_dbmdz-italian-electra": {
         "md5": "7a26e47b381542dbe09d376dfd231e60",
         "dependencies": [
           {
@@ -10829,7 +10829,7 @@
           }
         ]
       },
-      "parlamint_electra": {
+      "parlamint_dbmdz-italian-electra": {
         "md5": "28381f1672ba40b2dc5001f8063d3c08",
         "dependencies": [
           {
@@ -10872,7 +10872,7 @@
           }
         ]
       },
-      "partut_electra": {
+      "partut_dbmdz-italian-electra": {
         "md5": "a5b652d4a97ad53858b280786e1d185f",
         "dependencies": [
           {
@@ -10915,7 +10915,7 @@
           }
         ]
       },
-      "postwita_electra": {
+      "postwita_dbmdz-italian-electra": {
         "md5": "0907f610cdd841b39c08dfa6c1e5fc03",
         "dependencies": [
           {
@@ -10958,7 +10958,7 @@
           }
         ]
       },
-      "twittiro_electra": {
+      "twittiro_dbmdz-italian-electra": {
         "md5": "94efee346117113bcd0f4e68dbad139a",
         "dependencies": [
           {
@@ -11001,7 +11001,7 @@
           }
         ]
       },
-      "vit_electra": {
+      "vit_dbmdz-italian-electra": {
         "md5": "ed69468ee7e51051b02bae33497bb28c",
         "dependencies": [
           {
@@ -11262,7 +11262,7 @@
           }
         ]
       },
-      "combined_electra": {
+      "combined_dbmdz-italian-electra": {
         "md5": "4c0f62c061856a7ef147e7b4d13400bb",
         "dependencies": [
           {
@@ -11305,7 +11305,7 @@
           }
         ]
       },
-      "isdt_electra": {
+      "isdt_dbmdz-italian-electra": {
         "md5": "2ac66c86f7c379bbf4fea23e501f9220",
         "dependencies": [
           {
@@ -11348,7 +11348,7 @@
           }
         ]
       },
-      "markit_electra": {
+      "markit_dbmdz-italian-electra": {
         "md5": "34da7e73792d8a195bed54632a68448e",
         "dependencies": [
           {
@@ -11391,7 +11391,7 @@
           }
         ]
       },
-      "old_electra": {
+      "old_dbmdz-italian-electra": {
         "md5": "e148791649dc677879679e58604939ed",
         "dependencies": [
           {
@@ -11434,7 +11434,7 @@
           }
         ]
       },
-      "parlamint_electra": {
+      "parlamint_dbmdz-italian-electra": {
         "md5": "8c99f6dab3cf59fb0985cf125c5cb93b",
         "dependencies": [
           {
@@ -11477,7 +11477,7 @@
           }
         ]
       },
-      "partut_electra": {
+      "partut_dbmdz-italian-electra": {
         "md5": "34a779bf36753e4423883c232658748a",
         "dependencies": [
           {
@@ -11520,7 +11520,7 @@
           }
         ]
       },
-      "postwita_electra": {
+      "postwita_dbmdz-italian-electra": {
         "md5": "826c67457e5c2dfe1e9ecc2eda2c4555",
         "dependencies": [
           {
@@ -11563,7 +11563,7 @@
           }
         ]
       },
-      "twittiro_electra": {
+      "twittiro_dbmdz-italian-electra": {
         "md5": "5ffe68ed4b3eb4b5c4185ee64a4ba770",
         "dependencies": [
           {
@@ -11606,7 +11606,7 @@
           }
         ]
       },
-      "vit_electra": {
+      "vit_dbmdz-italian-electra": {
         "md5": "85e4a421694f7a8750c7ef234fa2afda",
         "dependencies": [
           {
@@ -11779,10 +11779,10 @@
         "tokenize": "combined_charlm",
         "mwt": "combined",
         "lemma": "combined_charlm",
-        "pos": "combined_electra",
-        "depparse": "combined_electra",
+        "pos": "combined_dbmdz-italian-electra",
+        "depparse": "combined_dbmdz-italian-electra",
         "ner": "fbk",
-        "constituency": "vit_electra"
+        "constituency": "vit_dbmdz-italian-electra"
       },
       "combined": {
         "tokenize": "combined_nocharlm",
@@ -11849,7 +11849,473 @@
       }
     },
     "default_md5": "d44dda22335ee65637a206bacb3b0571",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "constituency": {
+            "turin_electra": {
+              "md5": "84e085dbebf0a0fd9f729f74d45688a9",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "vit_electra": {
+              "md5": "0f24f4c426c3a3ec68ebb65cdd984c59",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "turin_dbmdz-italian-electra": null,
+            "vit_dbmdz-italian-electra": null
+          },
+          "depparse": {
+            "combined_electra": {
+              "md5": "d9f3af9d52d1ff6f842d5029cc2c2101",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "isdt_electra": {
+              "md5": "36d90c868868c8c2825d33f049ff19f6",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "markit_electra": {
+              "md5": "370a5558922ba5075aad9ddd4a3104c8",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "old_electra": {
+              "md5": "7a26e47b381542dbe09d376dfd231e60",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "parlamint_electra": {
+              "md5": "28381f1672ba40b2dc5001f8063d3c08",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "partut_electra": {
+              "md5": "a5b652d4a97ad53858b280786e1d185f",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "postwita_electra": {
+              "md5": "0907f610cdd841b39c08dfa6c1e5fc03",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "twittiro_electra": {
+              "md5": "94efee346117113bcd0f4e68dbad139a",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "vit_electra": {
+              "md5": "ed69468ee7e51051b02bae33497bb28c",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "combined_dbmdz-italian-electra": null,
+            "isdt_dbmdz-italian-electra": null,
+            "markit_dbmdz-italian-electra": null,
+            "old_dbmdz-italian-electra": null,
+            "parlamint_dbmdz-italian-electra": null,
+            "partut_dbmdz-italian-electra": null,
+            "postwita_dbmdz-italian-electra": null,
+            "twittiro_dbmdz-italian-electra": null,
+            "vit_dbmdz-italian-electra": null
+          },
+          "pos": {
+            "combined_electra": {
+              "md5": "4c0f62c061856a7ef147e7b4d13400bb",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "isdt_electra": {
+              "md5": "2ac66c86f7c379bbf4fea23e501f9220",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "markit_electra": {
+              "md5": "34da7e73792d8a195bed54632a68448e",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "old_electra": {
+              "md5": "e148791649dc677879679e58604939ed",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "parlamint_electra": {
+              "md5": "8c99f6dab3cf59fb0985cf125c5cb93b",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "partut_electra": {
+              "md5": "34a779bf36753e4423883c232658748a",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "postwita_electra": {
+              "md5": "826c67457e5c2dfe1e9ecc2eda2c4555",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "twittiro_electra": {
+              "md5": "5ffe68ed4b3eb4b5c4185ee64a4ba770",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "vit_electra": {
+              "md5": "85e4a421694f7a8750c7ef234fa2afda",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "conll17"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "combined_dbmdz-italian-electra": null,
+            "isdt_dbmdz-italian-electra": null,
+            "markit_dbmdz-italian-electra": null,
+            "old_dbmdz-italian-electra": null,
+            "parlamint_dbmdz-italian-electra": null,
+            "partut_dbmdz-italian-electra": null,
+            "postwita_dbmdz-italian-electra": null,
+            "twittiro_dbmdz-italian-electra": null,
+            "vit_dbmdz-italian-electra": null
+          }
+        },
+        "fields": {
+          "packages": {
+            "default": {
+              "tokenize": "combined_nocharlm",
+              "mwt": "combined",
+              "lemma": "combined_nocharlm",
+              "pos": "combined_charlm",
+              "depparse": "combined_charlm",
+              "ner": "fbk",
+              "constituency": "vit_charlm"
+            },
+            "default_fast": {
+              "tokenize": "combined_nocharlm",
+              "mwt": "combined",
+              "lemma": "combined_nocharlm",
+              "pos": "combined_nocharlm",
+              "depparse": "combined_nocharlm",
+              "ner": "fbk"
+            },
+            "default_accurate": {
+              "tokenize": "combined_charlm",
+              "mwt": "combined",
+              "lemma": "combined_charlm",
+              "pos": "combined_electra",
+              "depparse": "combined_electra",
+              "ner": "fbk",
+              "constituency": "vit_electra"
+            },
+            "combined": {
+              "tokenize": "combined_nocharlm",
+              "mwt": "combined",
+              "pos": "combined_charlm",
+              "lemma": "combined_nocharlm",
+              "depparse": "combined_charlm"
+            },
+            "isdt": {
+              "tokenize": "isdt_nocharlm",
+              "mwt": "isdt",
+              "pos": "isdt_charlm",
+              "lemma": "isdt_nocharlm",
+              "depparse": "isdt_charlm"
+            },
+            "markit": {
+              "tokenize": "markit_nocharlm",
+              "mwt": "markit",
+              "pos": "markit_charlm",
+              "lemma": "markit_nocharlm",
+              "depparse": "markit_charlm"
+            },
+            "old": {
+              "tokenize": "old_nocharlm",
+              "mwt": "old",
+              "pos": "old_charlm",
+              "lemma": "old_nocharlm",
+              "depparse": "old_charlm"
+            },
+            "parlamint": {
+              "tokenize": "parlamint_nocharlm",
+              "mwt": "parlamint",
+              "pos": "parlamint_charlm",
+              "lemma": "parlamint_nocharlm",
+              "depparse": "parlamint_charlm"
+            },
+            "partut": {
+              "tokenize": "partut_nocharlm",
+              "mwt": "partut",
+              "pos": "partut_charlm",
+              "lemma": "partut_nocharlm",
+              "depparse": "partut_charlm"
+            },
+            "postwita": {
+              "tokenize": "postwita_nocharlm",
+              "mwt": "postwita",
+              "pos": "postwita_charlm",
+              "lemma": "postwita_nocharlm",
+              "depparse": "postwita_charlm"
+            },
+            "twittiro": {
+              "tokenize": "twittiro_nocharlm",
+              "mwt": "twittiro",
+              "pos": "twittiro_charlm",
+              "lemma": "twittiro_nocharlm",
+              "depparse": "twittiro_charlm"
+            },
+            "vit": {
+              "tokenize": "vit_nocharlm",
+              "mwt": "vit",
+              "pos": "vit_charlm",
+              "lemma": "vit_nocharlm",
+              "depparse": "vit_charlm"
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Italian"
   },
   "italian": {
