@@ -15391,7 +15391,7 @@
         ]
       },
       "alpino_robbert-large": {
-        "md5": "94b61b04c4f2ef71757c7ec61ecf428b",
+        "md5": "1c6ee047cf00a4e0514d0233fe0e8fb9",
         "dependencies": [
           {
             "model": "pretrain",
@@ -15405,7 +15405,8 @@
             "model": "backward_charlm",
             "package": "ccwiki"
           }
-        ]
+        ],
+        "alternate_md5": "94b61b04c4f2ef71757c7ec61ecf428b"
       },
       "combined_charlm": {
         "md5": "13c361eaaaedba2c9bee8df7ff9cecfb",
@@ -15434,7 +15435,7 @@
         ]
       },
       "combined_robbert-large": {
-        "md5": "ea64346cf7ce749597815eb6a70675fb",
+        "md5": "aaeb5afd5ca42297d54fcdbb462e3ba2",
         "dependencies": [
           {
             "model": "pretrain",
@@ -15448,7 +15449,8 @@
             "model": "backward_charlm",
             "package": "ccwiki"
           }
-        ]
+        ],
+        "alternate_md5": "ea64346cf7ce749597815eb6a70675fb"
       },
       "lassysmall_charlm": {
         "md5": "179ad8580f89cd44c53fc67afb29035a",
@@ -15477,7 +15479,7 @@
         ]
       },
       "lassysmall_robbert-large": {
-        "md5": "8aef6d3f67e745687bc5657ee99efa07",
+        "md5": "87dd85d5fb528d8b0e5f6c5258c129ea",
         "dependencies": [
           {
             "model": "pretrain",
@@ -15491,7 +15493,8 @@
             "model": "backward_charlm",
             "package": "ccwiki"
           }
-        ]
+        ],
+        "alternate_md5": "8aef6d3f67e745687bc5657ee99efa07"
       }
     },
     "forward_charlm": {
@@ -15618,7 +15621,7 @@
         ]
       },
       "alpino_robbert-large": {
-        "md5": "752002b352efacaa5422bffd972078bf",
+        "md5": "c4c23c1004662eaf2d83bbcc4ca07836",
         "dependencies": [
           {
             "model": "pretrain",
@@ -15632,7 +15635,8 @@
             "model": "backward_charlm",
             "package": "ccwiki"
           }
-        ]
+        ],
+        "alternate_md5": "752002b352efacaa5422bffd972078bf"
       },
       "combined_charlm": {
         "md5": "cec76a86c6d1256395a4a05ca039729f",
@@ -15661,7 +15665,7 @@
         ]
       },
       "combined_robbert-large": {
-        "md5": "202d76c213602d08370d4e88643e7872",
+        "md5": "1e74cfb3ab287b86741739ea3a50a5a6",
         "dependencies": [
           {
             "model": "pretrain",
@@ -15675,7 +15679,8 @@
             "model": "backward_charlm",
             "package": "ccwiki"
           }
-        ]
+        ],
+        "alternate_md5": "202d76c213602d08370d4e88643e7872"
       },
       "lassysmall_charlm": {
         "md5": "9b2bb20dcb5091972969bba428080b3e",
@@ -15704,7 +15709,7 @@
         ]
       },
       "lassysmall_robbert-large": {
-        "md5": "be87215e28d8fed2df1a031cd90dc6ea",
+        "md5": "c2aeb637d21dbb076d572e1b4c110761",
         "dependencies": [
           {
             "model": "pretrain",
@@ -15718,7 +15723,8 @@
             "model": "backward_charlm",
             "package": "ccwiki"
           }
-        ]
+        ],
+        "alternate_md5": "be87215e28d8fed2df1a031cd90dc6ea"
       }
     },
     "pretrain": {
@@ -15817,7 +15823,120 @@
       }
     },
     "default_md5": "ebcde96e06ed59fa60c02fe62907f9a5",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "alpino_robbert-large": {
+              "md5": "94b61b04c4f2ef71757c7ec61ecf428b",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "ccwiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "ccwiki"
+                }
+              ]
+            },
+            "combined_robbert-large": {
+              "md5": "ea64346cf7ce749597815eb6a70675fb",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "ccwiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "ccwiki"
+                }
+              ]
+            },
+            "lassysmall_robbert-large": {
+              "md5": "8aef6d3f67e745687bc5657ee99efa07",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "ccwiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "ccwiki"
+                }
+              ]
+            }
+          },
+          "pos": {
+            "alpino_robbert-large": {
+              "md5": "752002b352efacaa5422bffd972078bf",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "ccwiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "ccwiki"
+                }
+              ]
+            },
+            "combined_robbert-large": {
+              "md5": "202d76c213602d08370d4e88643e7872",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "ccwiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "ccwiki"
+                }
+              ]
+            },
+            "lassysmall_robbert-large": {
+              "md5": "be87215e28d8fed2df1a031cd90dc6ea",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "ccwiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "ccwiki"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Dutch"
   },
   "dutch": {
