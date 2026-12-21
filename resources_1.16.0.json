@@ -13459,6 +13459,15 @@
   },
   "lv": {
     "depparse": {
+      "lvtb_lv-roberta-base": {
+        "md5": "6ca8d8d7dc02a9bd3854a842d850a84e",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          }
+        ]
+      },
       "lvtb_nocharlm": {
         "md5": "86902c0bb4e46b9b6416afb570457840",
         "dependencies": [
@@ -13475,6 +13484,15 @@
       }
     },
     "pos": {
+      "lvtb_lv-roberta-base": {
+        "md5": "dfdf8dfed23ecbec3cba794f8602be0b",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          }
+        ]
+      },
       "lvtb_nocharlm": {
         "md5": "74d5e4c496d5e699d71b435f664c9537",
         "dependencies": [
@@ -13517,8 +13535,8 @@
       "default_accurate": {
         "tokenize": "lvtb_nocharlm",
         "lemma": "lvtb_nocharlm",
-        "pos": "lvtb_nocharlm",
-        "depparse": "lvtb_nocharlm"
+        "pos": "lvtb_lv-roberta-base",
+        "depparse": "lvtb_lv-roberta-base"
       },
       "lvtb": {
         "tokenize": "lvtb_nocharlm",
@@ -13528,7 +13546,48 @@
       }
     },
     "default_md5": "185a667148910ca7e5a6b64dacaa4219",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "lvtb_lv-roberta-base": null
+          },
+          "pos": {
+            "lvtb_lv-roberta-base": null
+          }
+        },
+        "fields": {
+          "packages": {
+            "default": {
+              "tokenize": "lvtb_nocharlm",
+              "lemma": "lvtb_nocharlm",
+              "pos": "lvtb_nocharlm",
+              "depparse": "lvtb_nocharlm"
+            },
+            "default_fast": {
+              "tokenize": "lvtb_nocharlm",
+              "lemma": "lvtb_nocharlm",
+              "pos": "lvtb_nocharlm",
+              "depparse": "lvtb_nocharlm"
+            },
+            "default_accurate": {
+              "tokenize": "lvtb_nocharlm",
+              "lemma": "lvtb_nocharlm",
+              "pos": "lvtb_nocharlm",
+              "depparse": "lvtb_nocharlm"
+            },
+            "lvtb": {
+              "tokenize": "lvtb_nocharlm",
+              "pos": "lvtb_nocharlm",
+              "lemma": "lvtb_nocharlm",
+              "depparse": "lvtb_nocharlm"
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Latvian"
   },
   "latvian": {
