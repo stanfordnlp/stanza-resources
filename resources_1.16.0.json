@@ -4874,7 +4874,7 @@
         ]
       },
       "combined_bertin-roberta": {
-        "md5": "4d1ef165873817f102901f82255bb63e",
+        "md5": "0bf7ac067316379e05fdcfdec85a4f41",
         "dependencies": [
           {
             "model": "pretrain",
@@ -4888,10 +4888,11 @@
             "model": "backward_charlm",
             "package": "newswiki"
           }
-        ]
+        ],
+        "alternate_md5": "4d1ef165873817f102901f82255bb63e"
       },
       "combined_charlm": {
-        "md5": "7f2b25354f1cb92ef35782bf0abbef24",
+        "md5": "f5aa0e02420eae96ef3fd79eae9093ca",
         "dependencies": [
           {
             "model": "pretrain",
@@ -4904,6 +4905,16 @@
           {
             "model": "backward_charlm",
             "package": "newswiki"
+          }
+        ],
+        "alternate_md5": "7f2b25354f1cb92ef35782bf0abbef24"
+      },
+      "combined_nocharlm": {
+        "md5": "f600043bc374f69955a5445323bb8ef3",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
           }
         ]
       },
@@ -5072,7 +5083,7 @@
         ]
       },
       "ancora_charlm": {
-        "md5": "a0efa0be49912e4a2b19b748bfc92b14",
+        "md5": "93a26c934518175c0465c5df7fdb05c0",
         "dependencies": [
           {
             "model": "pretrain",
@@ -5086,7 +5097,8 @@
             "model": "backward_charlm",
             "package": "newswiki"
           }
-        ]
+        ],
+        "alternate_md5": "a0efa0be49912e4a2b19b748bfc92b14"
       },
       "ancora_nocharlm": {
         "md5": "ec51d33c59b53eef6a8d06f7075b4126",
@@ -5098,7 +5110,7 @@
         ]
       },
       "combined_bertin-roberta": {
-        "md5": "b08602f5d0283e5b003b2fc4b4f4c6a6",
+        "md5": "86196d7dd9a700f3d9d0aa3533d3ccb7",
         "dependencies": [
           {
             "model": "pretrain",
@@ -5112,10 +5124,11 @@
             "model": "backward_charlm",
             "package": "newswiki"
           }
-        ]
+        ],
+        "alternate_md5": "b08602f5d0283e5b003b2fc4b4f4c6a6"
       },
       "combined_charlm": {
-        "md5": "0e9aba2fcc807341a527f9a4b7e50c80",
+        "md5": "5904b2a33f586c415c2bcdf79e83c29e",
         "dependencies": [
           {
             "model": "pretrain",
@@ -5129,16 +5142,18 @@
             "model": "backward_charlm",
             "package": "newswiki"
           }
-        ]
+        ],
+        "alternate_md5": "0e9aba2fcc807341a527f9a4b7e50c80"
       },
       "combined_nocharlm": {
-        "md5": "0d1e8f58d84922add1f653fe042ca92a",
+        "md5": "8d1ac47afe8526b5184140cc93726a89",
         "dependencies": [
           {
             "model": "pretrain",
             "package": "conll17"
           }
-        ]
+        ],
+        "alternate_md5": "0d1e8f58d84922add1f653fe042ca92a"
       },
       "gsd_bertin-roberta": {
         "md5": "68fe7e5e6b5dddbc43709afb0552d4aa",
@@ -5158,7 +5173,7 @@
         ]
       },
       "gsd_charlm": {
-        "md5": "1a942a055efe7c02d01584986677a2a6",
+        "md5": "b32046008e1e1fa037345f29cd6d5002",
         "dependencies": [
           {
             "model": "pretrain",
@@ -5172,7 +5187,8 @@
             "model": "backward_charlm",
             "package": "newswiki"
           }
-        ]
+        ],
+        "alternate_md5": "1a942a055efe7c02d01584986677a2a6"
       },
       "gsd_nocharlm": {
         "md5": "588cb1a46bc16fc2d184f7343e222eee",
@@ -5298,7 +5314,7 @@
         "mwt": "combined",
         "lemma": "combined_nocharlm",
         "pos": "combined_nocharlm",
-        "depparse": "combined_charlm",
+        "depparse": "combined_nocharlm",
         "ner": "conll02",
         "sentiment": "tass2020_charlm",
         "optional": {
@@ -5340,8 +5356,196 @@
         "depparse": "gsd_charlm"
       }
     },
-    "default_md5": "86b29efd7b287c1e963a82e1407cc3bc",
-    "model_version": "1.16.0",
+    "default_md5": "0605c71a42e9004190fc22787b590fae",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "combined_bertin-roberta": {
+              "md5": "4d1ef165873817f102901f82255bb63e",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "newswiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "newswiki"
+                }
+              ]
+            },
+            "combined_charlm": {
+              "md5": "7f2b25354f1cb92ef35782bf0abbef24",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "newswiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "newswiki"
+                }
+              ]
+            },
+            "combined_nocharlm": null
+          },
+          "pos": {
+            "ancora_charlm": {
+              "md5": "a0efa0be49912e4a2b19b748bfc92b14",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "newswiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "newswiki"
+                }
+              ]
+            },
+            "combined_bertin-roberta": {
+              "md5": "b08602f5d0283e5b003b2fc4b4f4c6a6",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "newswiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "newswiki"
+                }
+              ]
+            },
+            "combined_charlm": {
+              "md5": "0e9aba2fcc807341a527f9a4b7e50c80",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "newswiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "newswiki"
+                }
+              ]
+            },
+            "combined_nocharlm": {
+              "md5": "0d1e8f58d84922add1f653fe042ca92a",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                }
+              ]
+            },
+            "gsd_charlm": {
+              "md5": "1a942a055efe7c02d01584986677a2a6",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "newswiki"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "newswiki"
+                }
+              ]
+            }
+          }
+        },
+        "fields": {
+          "packages": {
+            "default": {
+              "tokenize": "combined_nocharlm",
+              "mwt": "combined",
+              "lemma": "combined_nocharlm",
+              "pos": "combined_charlm",
+              "depparse": "combined_charlm",
+              "ner": "conll02",
+              "sentiment": "tass2020_charlm",
+              "constituency": "combined_charlm",
+              "optional": {
+                "coref": "udcoref_xlm-roberta-lora"
+              }
+            },
+            "default_fast": {
+              "tokenize": "combined_nocharlm",
+              "mwt": "combined",
+              "lemma": "combined_nocharlm",
+              "pos": "combined_nocharlm",
+              "depparse": "combined_charlm",
+              "ner": "conll02",
+              "sentiment": "tass2020_charlm",
+              "optional": {
+                "coref": "udcoref_xlm-roberta-lora"
+              }
+            },
+            "default_accurate": {
+              "tokenize": "combined_charlm",
+              "mwt": "combined",
+              "lemma": "combined_charlm",
+              "pos": "combined_bertin-roberta",
+              "depparse": "combined_bertin-roberta",
+              "ner": "conll02",
+              "sentiment": "tass2020_bertin-roberta",
+              "constituency": "combined_bertin-roberta",
+              "optional": {
+                "coref": "udcoref_xlm-roberta-lora"
+              }
+            },
+            "ancora": {
+              "tokenize": "ancora_nocharlm",
+              "mwt": "ancora",
+              "pos": "ancora_charlm",
+              "lemma": "ancora_nocharlm",
+              "depparse": "ancora_charlm"
+            },
+            "combined": {
+              "tokenize": "combined_nocharlm",
+              "mwt": "combined",
+              "pos": "combined_charlm",
+              "lemma": "combined_nocharlm",
+              "depparse": "combined_charlm"
+            },
+            "gsd": {
+              "tokenize": "gsd_nocharlm",
+              "mwt": "gsd",
+              "pos": "gsd_charlm",
+              "lemma": "gsd_nocharlm",
+              "depparse": "gsd_charlm"
+            }
+          },
+          "default_md5": "86b29efd7b287c1e963a82e1407cc3bc"
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
+    "alternate_default_md5": "86b29efd7b287c1e963a82e1407cc3bc",
     "lang_name": "Spanish"
   },
   "spanish": {
