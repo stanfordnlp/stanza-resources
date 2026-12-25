@@ -13556,6 +13556,15 @@
   },
   "lt": {
     "depparse": {
+      "alksnis_litlat-bert": {
+        "md5": "042731a2b99bfb015b2625c67b794b43",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "fasttextwiki"
+          }
+        ]
+      },
       "alksnis_nocharlm": {
         "md5": "ab6c3c20eee24a79bb95ff6284c7a3ab",
         "dependencies": [
@@ -13584,6 +13593,15 @@
       }
     },
     "pos": {
+      "alksnis_litlat-bert": {
+        "md5": "4d7535b6c9977cf0d7022d0ef7fa35eb",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "fasttextwiki"
+          }
+        ]
+      },
       "alksnis_nocharlm": {
         "md5": "d219772a9a2ce1ce8a1e04b67abc21fc",
         "dependencies": [
@@ -13655,7 +13673,20 @@
       }
     },
     "default_md5": "40d0454762c0b3f4846bba5ae83d9028",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "alksnis_litlat-bert": null
+          },
+          "pos": {
+            "alksnis_litlat-bert": null
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Lithuanian"
   },
   "lithuanian": {
