@@ -21411,6 +21411,23 @@
           }
         ]
       },
+      "iu_lang-uk-electra-base": {
+        "md5": "bf69480cdfeb4970bf5e4b261bb7bd14",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          },
+          {
+            "model": "forward_charlm",
+            "package": "conll17"
+          },
+          {
+            "model": "backward_charlm",
+            "package": "conll17"
+          }
+        ]
+      },
       "iu_nocharlm": {
         "md5": "47595d9d5c443ccc62f0027ef1db1ee5",
         "dependencies": [
@@ -21625,7 +21642,7 @@
         "mwt": "iu",
         "lemma": "iu_charlm",
         "pos": "iu_charlm",
-        "depparse": "iu_charlm",
+        "depparse": "iu_lang-uk-electra-base",
         "ner": "languk"
       },
       "iu": {
@@ -21643,7 +21660,58 @@
       }
     },
     "default_md5": "4bc46dc1bb18e783a2a1bb8989d6516a",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "iu_lang-uk-electra-base": null
+          }
+        },
+        "fields": {
+          "packages": {
+            "default": {
+              "tokenize": "iu_nocharlm",
+              "mwt": "iu",
+              "lemma": "iu_nocharlm",
+              "pos": "iu_charlm",
+              "depparse": "iu_charlm",
+              "ner": "languk"
+            },
+            "default_fast": {
+              "tokenize": "iu_nocharlm",
+              "mwt": "iu",
+              "lemma": "iu_nocharlm",
+              "pos": "iu_nocharlm",
+              "depparse": "iu_nocharlm",
+              "ner": "languk"
+            },
+            "default_accurate": {
+              "tokenize": "iu_charlm",
+              "mwt": "iu",
+              "lemma": "iu_charlm",
+              "pos": "iu_charlm",
+              "depparse": "iu_charlm",
+              "ner": "languk"
+            },
+            "iu": {
+              "tokenize": "iu_nocharlm",
+              "mwt": "iu",
+              "pos": "iu_charlm",
+              "lemma": "iu_nocharlm",
+              "depparse": "iu_charlm"
+            },
+            "parlamint": {
+              "tokenize": "parlamint_nocharlm",
+              "pos": "parlamint_charlm",
+              "lemma": "parlamint_nocharlm",
+              "depparse": "parlamint_charlm"
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Ukrainian"
   },
   "ukrainian": {
