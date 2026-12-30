@@ -4210,7 +4210,7 @@
         ]
       },
       "combined_electra-large": {
-        "md5": "962b9b270f83adf380f35b8f369e6e73",
+        "md5": "a248f6a7f2c6c82d3ad1fdd3c0d5560b",
         "dependencies": [
           {
             "model": "pretrain",
@@ -4224,7 +4224,8 @@
             "model": "backward_charlm",
             "package": "1billion"
           }
-        ]
+        ],
+        "alternate_md5": "962b9b270f83adf380f35b8f369e6e73"
       },
       "combined_nocharlm": {
         "md5": "419c81418c2bc60dd3b11c7000b37103",
@@ -4773,7 +4774,33 @@
       }
     },
     "default_md5": "695da4d51c95c4103240f13a41cfea5b",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "pos": {
+            "combined_electra-large": {
+              "md5": "962b9b270f83adf380f35b8f369e6e73",
+              "dependencies": [
+                {
+                  "model": "pretrain",
+                  "package": "conll17"
+                },
+                {
+                  "model": "forward_charlm",
+                  "package": "1billion"
+                },
+                {
+                  "model": "backward_charlm",
+                  "package": "1billion"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "English"
   },
   "english": {
