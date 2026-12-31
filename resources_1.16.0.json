@@ -1584,6 +1584,15 @@
             "package": "conll17"
           }
         ]
+      },
+      "pdtc_robeczech-base": {
+        "md5": "c23403818f05d9c6f8e0a3affccd69b6",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          }
+        ]
       }
     },
     "lemma": {
@@ -1644,6 +1653,15 @@
       },
       "pdtc_nocharlm": {
         "md5": "8dc26596b78ef364317ba4fae802f8de",
+        "dependencies": [
+          {
+            "model": "pretrain",
+            "package": "conll17"
+          }
+        ]
+      },
+      "pdtc_robeczech-base": {
+        "md5": "241f64b8fccb1fcd37f79154cede6dc6",
         "dependencies": [
           {
             "model": "pretrain",
@@ -1742,7 +1760,20 @@
       }
     },
     "default_md5": "4ef55cdb73f9738b0d620b1d3a932fb0",
-    "model_version": "1.16.0",
+    "model_version": "1.16.0.1",
+    "revisions": {
+      "1.16.0": {
+        "models": {
+          "depparse": {
+            "pdtc_robeczech-base": null
+          },
+          "pos": {
+            "pdtc_robeczech-base": null
+          }
+        }
+      }
+    },
+    "alternate_model_version": "1.16.0",
     "lang_name": "Czech"
   },
   "czech": {
